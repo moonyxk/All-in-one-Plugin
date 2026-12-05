@@ -1,0 +1,12 @@
+language: java
+dist: noble
+
+jdk:
+  - openjdk25
+
+cache: packages
+
+install: true
+
+script:
+  - mvn --batch-mode --no-transfer-progress verify
